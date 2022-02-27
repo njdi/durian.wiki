@@ -1,4 +1,4 @@
-Xbatis 是一个 SpringBoot 应用环境中使用的数据管理框架，它基于 MyBatis 实现，支持 MySQL，可以使用更加 **Java** 的方式实现业务逻辑中的 CRUD 操作。
+[Xbatis](https://github.com/njdi/durian) 是一个 SpringBoot 应用环境中使用的数据管理框架，它基于 MyBatis 实现，支持 MySQL，可以使用更加 **Java** 的方式实现业务逻辑中的 CRUD 操作。
 
 # 安装
 
@@ -349,6 +349,10 @@ Create create = Create.builder()
 
 创建 Create 实例时，使用了 DbConfigurer 中表名和列名的公共静态常量。
 
+### update
+
+**update** 用于描述是否使用 **插入更新**（INSERT ... ON DUPLICATE KEY UPDATE ...） 特性，默认值：false（不使用）。
+
 ### id
 
 **id** 是 Create 中一个很重要的属性，它要求 MySQL 数据表中的主键字段名称为 **id**，且必须是自增的；使用 XbatisManager 执行插入操作后，可以获取已插入记录的主键值：
@@ -363,6 +367,8 @@ log.info("id: {}", id);
 ```java
 log.info("id: {}", create.getId());
 ```
+
+> 使用 **插入更新** 特性时，如果数据库中没有实际的值被插入或更新，主键返回值为 -1 或 null。
 
 ### Creates
 
