@@ -1,10 +1,10 @@
-# durian
+# Durian
 
-## common
+## Common
 
-**common** 是一个 Java 应用环境中使用的常用编程组件库，包含：
+**Common** 是一个 Java 应用环境中使用的常用编程组件库，包含：
 
-* [Json]()
+* [Json](https://github.com/njdi/durian/wiki/Durian-Common-Json)
 * [Bean]()
 * [Uuid]()
 
