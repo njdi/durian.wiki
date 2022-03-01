@@ -1,11 +1,13 @@
-# durian
+# Durian
 
-## common
+## Common
 
 * [Json](https://github.com/njdi/durian/wiki/Durian-Common-Json)
 * [Bean]()
 * [Uuid]()
 
-## xbatis
+## Xbatis
 
-## config
+* [Xbatis](https://github.com/njdi/durian/wiki/Xbatis)
+
+## Config
