@@ -1,5 +1,44 @@
 **Json** 是一个用于 **Java 对象** 和 **Json 文本** 相互转换的工具类。
 
+# 安装
+
+## 下载源码
+
+```
+git clone https://github.com/njdi/durian.git
+```
+
+## 编译源码
+
+```
+cd durian/
+```
+
+切换至最新版本（Tag），如：0.4，
+
+```
+git checkout 0.4
+```
+
+编译安装至本地 Maven 仓库：
+
+```
+mvn clean package
+```
+## 添加依赖
+
+SpringBoot 应用使用 Config 时，需要在 Maven pom.xml 中添加：
+
+```
+<dependency>
+  <groupId>io.njdi</groupId>
+  <artifactId>durian-common</artifactId>
+  <version>${version}</version>
+</dependency>
+```
+
+**${version}** 替换为具体的版本号，如：0.4。
+
 # Java 对象
 
 Java 对象支持如下类型：基本数据类型、数组、列表、字典。
